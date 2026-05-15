@@ -143,9 +143,4 @@ BR2_PACKAGE_SAMBA4=y
 # VIGTIGT: Aktiver server-delen (ellers får du kun klient-værktøjer)
 BR2_PACKAGE_SAMBA4_SERVER=y
 
-# Valgfrit: Aktiver Avahi-support så den dukker op automatisk i Linux Mint
-#BR2_PACKAGE_SAMBA4_AD_DC=y
-BR2_PACKAGE_SAMBA4_ADS=y
 
-# Valgfrit: Support for udvidede attributter (godt for fil-kompatibilitet)
-BR2_PACKAGE_PYTHON3=y
