@@ -1,3 +1,4 @@
 # Locally computed:
-sha256  326d6deb8eaf60bc4a66a1cbab20409f328bdddcafe77207c6bcd88d768076e3  compiler-rt-20.1.7.src.tar.xz
+sha256  dd54ae21aee1780fac59445b51ebff601ad016b31ac3a7de3b21126fd3ccb229  compiler-rt-21.1.8.src.tar.xz
+sha256  7fe99424384aea529ffaeec9cc9dfb8b451fd1852c03fc109e426fe208a1f1a7  third-party-21.1.8.src.tar.xz
 sha256  1a8f1058753f1ba890de984e48f0242a3a5c29a6a8f2ed9fd813f36985387e8d  LICENSE.TXT
