@@ -24,3 +24,4 @@ gpu_mem_1024=100
 
 # Enable UART0 for serial console on ttyAMA0
 dtoverlay=miniuart-bt
+dtparam=audio=on

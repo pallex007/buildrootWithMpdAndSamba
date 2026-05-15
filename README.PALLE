@@ -1,0 +1,30 @@
+Config: configs/palle_defconfig
+
+make palle_defconfig
+make
+
+Image in: output/images/sdcard.img
+USB aftryksskriver
+
+midlertidige rettelser i .config
+
+Use pipewire
+
+
+rfkill unblock wifi
+
+https://www.linuxquestions.org/questions/showthread.php?p=6507739#post6507739
+I've been using pipewire system wide for some time, running as a separate user from an rc-script. The main thing I had to set up was to `export PIPEWIRE_RUNTIME_DIR=/run/pipewire` from a file in /etc/profile.d that is sourced by the rc-script, so that the pipewire daemon puts its sockets somewhere subsequent programs knows to look for them. And to allow members of the audio group to connect, in the context.modules section of my pipewire.conf, I have:
+Code:
+    { name = libpipewire-module-protocol-native
+        args = { sockets = [
+                { name = "pipewire-0",         group = "audio", mode = "0770" },
+                { name = "pipewire-0-manager", group = "audio", mode = "0770" }
+        ]}}
+If you don't need bluetooth or other fancy stuff that'll do, otherwise make sure to launch a D-Bus session as the same daemon user prior to starting pipewire, e.g.
+Code:
+export DBUS_SESSION_BUS_ADDRESS="unix:path=$PIPEWIRE_RUNTIME_DIR/pw-dbus-session"
+dbus-daemon --session --address=$DBUS_SESSION_BUS_ADDRESS
+pipewire
+wireplumber
+
